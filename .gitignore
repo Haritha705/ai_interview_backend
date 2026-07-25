@@ -62,5 +62,6 @@ desktop.ini
 .pytest_cache/
 .coverage
 htmlcov/
-
+test_upload_script.py
+test_upload.pdf
 

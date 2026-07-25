@@ -3,7 +3,7 @@ from vectordb.retriever import get_interview_questions
 from llm.fallback import generate_response
 
 
-def generate_questions(skills, projects):
+async def generate_questions(skills, projects):
 
     # --------------------------------------------------
     # Step 1: Detect Candidate Role
@@ -21,7 +21,7 @@ def generate_questions(skills, projects):
     # --------------------------------------------------
     # Step 3: Retrieve Questions using RAG
     # --------------------------------------------------
-    questions = get_interview_questions(
+    questions = await get_interview_questions(
         query=query,
         resume_role=role
     )

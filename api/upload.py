@@ -43,7 +43,7 @@ async def upload_resume(file: UploadFile = File(...)):
 
         print("\n===== STEP 4 : Generating Questions =====")
 
-        questions = generate_questions(
+        questions = await generate_questions(
             skills=resume_data["skills"],
             projects=resume_data["projects"]
         )

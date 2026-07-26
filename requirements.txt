@@ -4,7 +4,10 @@ motor
 pymongo
 litellm==1.82.6
 pymupdf
-
 python-dotenv
-
 pydantic
+groq
+google-generativeai
+edge-tts
+sounddevice
+soundfile

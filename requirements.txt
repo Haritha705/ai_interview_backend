@@ -11,3 +11,4 @@ google-generativeai
 edge-tts
 sounddevice
 soundfile
+python-multipart
